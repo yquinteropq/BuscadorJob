@@ -1,0 +1,17 @@
+# Credenciales y configuración local
+.env
+
+# Cache del script
+jobs_cache.json
+profile_cache.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# PDFs del CV (datos personales)
+*.pdf
